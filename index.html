@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practico 8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="Caja">
+        <h2 class="card-title">☐ Ejercicio 08: Números del 1 al 10</h2>
+        <div class="Mini-Caja">
+        <p>Usa un bucle for para mostrar los números del 1 al 10.</p>
+        </div>
+        <p id="instruction-text">Haz clic para ejecutar.</p>
+
+        <div id="Box" class="Box">
+            </div>
+
+        <button id="showNumbersBtn" onclick="showNumbers()">Mostrar Números!</button>
+    </div>
+
+    <script>
+
+    function showNumbers() {
+    let output = '';
+
+    for (let i = 1; i <= 10; i++) {
+        output += i + '<br>';
+    }
+
+    const container = document.getElementById('Box');
+
+    if (container) {
+        container.innerHTML= output;
+        document.getElementById('showNumbersBtn').disabled = true;
+        document.getElementById('instruction-text').textContent = "¡Ejecutado!";
+    }
+}
+ 
+    </script>
+
+</body>
+</html>
